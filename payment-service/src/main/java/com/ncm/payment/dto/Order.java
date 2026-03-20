@@ -1,0 +1,125 @@
+package com.ncm.payment.dto;
+
+public class Order {
+	
+	private Long id;
+
+    private Long productId;
+
+    private int quantity;
+
+    private Double totalPrice;
+
+    private String status;
+    
+    private String customerName;
+    
+    private String email;
+    
+    
+
+	public Order() {
+		super();
+	}
+
+
+
+	public Order(Long id, Long productId, int quantity, Double totalPrice, String status, String customerName,
+			String email) {
+		super();
+		this.id = id;
+		this.productId = productId;
+		this.quantity = quantity;
+		this.totalPrice = totalPrice;
+		this.status = status;
+		this.customerName = customerName;
+		this.email = email;
+	}
+
+
+
+	public Long getId() {
+		return id;
+	}
+
+
+
+	public void setId(Long id) {
+		this.id = id;
+	}
+
+
+
+	public Long getProductId() {
+		return productId;
+	}
+
+
+
+	public void setProductId(Long productId) {
+		this.productId = productId;
+	}
+
+
+
+	public int getQuantity() {
+		return quantity;
+	}
+
+
+
+	public void setQuantity(int quantity) {
+		this.quantity = quantity;
+	}
+
+
+
+	public Double getTotalPrice() {
+		return totalPrice;
+	}
+
+
+
+	public void setTotalPrice(Double totalPrice) {
+		this.totalPrice = totalPrice;
+	}
+
+
+
+	public String getStatus() {
+		return status;
+	}
+
+
+
+	public void setStatus(String status) {
+		this.status = status;
+	}
+
+
+
+	public String getCustomerName() {
+		return customerName;
+	}
+
+
+
+	public void setCustomerName(String customerName) {
+		this.customerName = customerName;
+	}
+
+
+
+	public String getEmail() {
+		return email;
+	}
+
+
+
+	public void setEmail(String email) {
+		this.email = email;
+	}
+    
+    
+
+}
