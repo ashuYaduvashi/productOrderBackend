@@ -43,6 +43,9 @@ public class OrderService {
         payment.setAmount(savedOrder.getTotalPrice());
         payment.setCustomerName(savedOrder.getCustomerName());
         payment.setEmail(savedOrder.getEmail());
+        payment.setPhone("9999999999");
+        payment.setOrderId(savedOrder.getId().toString());
+
 
         paymentClient.createOrder(payment);
 

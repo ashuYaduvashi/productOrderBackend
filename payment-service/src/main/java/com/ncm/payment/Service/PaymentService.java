@@ -206,6 +206,13 @@ public class PaymentService {
     public String createOrder(Payment payment) throws RazorpayException {
 
 //        String fakeOrderId = "order_" + UUID.randomUUID();
+    	
+    	
+        payment.setCreatedAt(LocalDateTime.now());
+
+        if (payment.getPaymentId() == null) {
+            payment.setPaymentId("PAY_" + System.currentTimeMillis());
+        }
 
     	if (payment.getOrderId() == null) {
             throw new RuntimeException("OrderId is required");
